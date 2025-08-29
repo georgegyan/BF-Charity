@@ -1,12 +1,80 @@
 {% extends 'main/base.html' %}
 
 {% block content %}
-<h1>Our Projects</h1>
-<p>We are currently working on several initiatives to support our community:</p>
-<ul>
-    <li>Food distribution programs</li>
-    <li>Educational support for children</li>
-    <li>Community development projects</li>
-    <li>Healthcare access initiatives</li>
-</ul>
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h1>Our Programs & Projects</h1>
+        <p class="lead">Creating meaningful impact through targeted initiatives</p>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     class="card-img-top" alt="Food Security" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h3>Food Security Program</h3>
+                    <p>Our food security initiative provides nutritious meals and food packages to families facing food insecurity. We operate community kitchens and distribution centers across the region.</p>
+                    <ul>
+                        <li>Weekly food distribution</li>
+                        <li>Community kitchen programs</li>
+                        <li>Nutrition education workshops</li>
+                        <li>Emergency food assistance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     class="card-img-top" alt="Education Support" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h3>Education Support Initiative</h3>
+                    <p>We believe education is the key to breaking the cycle of poverty. Our education programs provide resources and opportunities for children and youth.</p>
+                    <ul>
+                        <li>School supplies distribution</li>
+                        <li>Scholarship programs</li>
+                        <li>After-school tutoring</li>
+                        <li>Computer literacy classes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d15?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     class="card-img-top" alt="Healthcare Access" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h3>Healthcare Access Program</h3>
+                    <p>We facilitate access to healthcare services for underserved communities through partnerships with medical professionals and clinics.</p>
+                    <ul>
+                        <li>Medical screening camps</li>
+                        <li>Health education workshops</li>
+                        <li>Medication assistance</li>
+                        <li>Mental health support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1549056572-75914d6d7e1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     class="card-img-top" alt="Community Development" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h3>Community Development</h3>
+                    <p>We work with local communities to identify needs and develop sustainable solutions that empower residents and create lasting change.</p>
+                    <ul>
+                        <li>Community clean-up projects</li>
+                        <li>Skills training workshops</li>
+                        <li>Small business support</li>
+                        <li>Infrastructure improvements</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
 {% endblock %}
