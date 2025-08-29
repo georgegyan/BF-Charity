@@ -1,0 +1,127 @@
+{% extends 'main/base.html' %}
+
+{% block hero_section %}
+<!-- Hero Section -->
+<section class="cn-hero">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">Transforming Lives Through Compassion</h1>
+        <p class="lead mb-4">Blessed Foundation is dedicated to creating lasting change in our community through targeted programs and unwavering support for those in need.</p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+            <a href="{% url 'donate' %}" class="btn btn-light btn-lg">Donate Now</a>
+            <a href="{% url 'projects' %}" class="btn btn-outline-light btn-lg">Learn More</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block content %}
+<!-- Impact Statistics -->
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3">
+                <div class="cn-stat-card">
+                    <div class="cn-stat-number">1,250+</div>
+                    <p>Lives Impacted</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="cn-stat-card">
+                    <div class="cn-stat-number">15+</div>
+                    <p>Community Programs</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="cn-stat-card">
+                    <div class="cn-stat-number">5+</div>
+                    <p>Years of Service</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="cn-stat-card">
+                    <div class="cn-stat-number">200+</div>
+                    <p>Active Volunteers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Programs -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>Our Featured Programs</h2>
+            <p class="lead">Making a difference where it matters most</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card cn-program-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Food Security</h5>
+                        <p class="card-text">Providing nutritious meals and food packages to families in need across our community.</p>
+                        <a href="{% url 'projects' %}" class="btn btn-cn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card cn-program-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Education Support</h5>
+                        <p class="card-text">Ensuring children have access to quality education through scholarships and school supplies.</p>
+                        <a href="{% url 'projects' %}" class="btn btn-cn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card cn-program-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Healthcare Access</h5>
+                        <p class="card-text">Facilitating medical care and health services for underserved communities.</p>
+                        <a href="{% url 'projects' %}" class="btn btn-cn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Donation CTA -->
+<section class="cn-donate-cta">
+    <div class="container">
+        <h2 class="mb-3">Your Support Makes a Difference</h2>
+        <p class="lead mb-4">Every donation, no matter the size, helps us continue our vital work in the community.</p>
+        <a href="{% url 'donate' %}" class="btn btn-cn-primary btn-lg">Make a Donation</a>
+    </div>
+</section>
+
+<!-- Recent Impact -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>Recent Impact Stories</h2>
+            <p class="lead">See how your support is changing lives</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">1000+ Meals Served</h5>
+                        <p class="card-text">Thanks to your donations, we've served over 1000 meals to families in need this month alone.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">New Learning Center</h5>
+                        <p class="card-text">Our new community learning center is now open, providing educational resources to 50+ children daily.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
